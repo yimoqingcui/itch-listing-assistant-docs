@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Asset Listing Assistant for itch.io</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 36px 40px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; color: #f8fafc; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">100% Local Processing &bull; Zero Data Collection</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Extension:</strong> Asset Listing Assistant for itch.io (Microsoft Edge Extension)<br />
+      <strong>Developer / Publisher:</strong> xunzhaogangwan<br />
+      <strong>Effective Date:</strong> December 25, 2026
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>
+      <strong>Asset Listing Assistant for itch.io</strong> is a browser extension designed for
+      <strong>Microsoft Edge</strong> (and Chromium-based browsers) that helps independent game and
+      asset creators audit their own <code>itch.io</code> project edit pages and generate structured
+      listing drafts from local folders. This extension is an independent third-party tool and is
+      not affiliated with or endorsed by itch.io.
+    </p>
+
+    <h2>2. Data Collection &amp; Transmission</h2>
+    <p>
+      We do <strong>not</strong> collect, store, sell, or transmit any personal data, browsing history,
+      account credentials, analytics, telemetry, or project files to any external server.
+    </p>
+    <ul>
+      <li><strong>No external network requests:</strong> Version 0.1.0 operates 100% locally inside your Microsoft Edge browser using bundled deterministic rules.</li>
+      <li><strong>No AI or third-party APIs:</strong> Your page descriptions, tags, and local folder files are never sent to any AI service or cloud backend.</li>
+      <li><strong>No tracking or ads:</strong> The extension contains no analytics scripts, tracking pixels, cookies, or advertisements.</li>
+    </ul>
+
+    <h2>3. Local Folder &amp; Page Access</h2>
+    <ul>
+      <li>
+        <strong>Active itch.io Edit Pages (<code>https://itch.io/game/edit/*</code> and <code>https://itch.io/game/new*</code>):</strong>
+        Only when you explicitly click <em>Scan Open Edit Page</em>, <em>Apply</em>, or <em>Fill into Open Edit Page</em>,
+        the extension reads or fills form fields on that active tab. It never clicks Save or Publish automatically.
+      </li>
+      <li>
+        <strong>Local Folder Scanning:</strong> When you choose or drop a local folder in the Side Panel,
+        file names, counts, sizes, basic image dimensions, and local README text are inspected purely in browser memory
+        to generate your listing draft. Files are never uploaded anywhere.
+      </li>
+      <li>
+        <strong>Local Browser Storage (<code>chrome.storage.local</code>):</strong> Used solely on your device
+        to store your form preferences (such as your default storefront URL) and a temporary local Undo snapshot
+        before applying edits to a page. You can clear this data at any time by uninstalling the extension or
+        clearing extension storage in Microsoft Edge.
+      </li>
+    </ul>
+
+    <h2>4. Permissions Justification</h2>
+    <ul>
+      <li><code>sidePanel</code>: Displays the extension workspace alongside your itch.io edit page in Microsoft Edge.</li>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Reads and fills form fields strictly on the active itch.io edit/new project tab when triggered by you.</li>
+      <li><code>storage</code>: Saves your local preferences and Undo backup on your own device.</li>
+      <li><code>host_permissions</code> (<code>itch.io/game/edit/*</code>, <code>itch.io/game/new*</code>): Restricts page access exclusively to itch.io creator project edit pages.</li>
+    </ul>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      If future versions introduce optional features (such as optional remote tag-library updates or license key
+      validation for optional Pro features), this Privacy Policy will be updated before release and any network
+      activity will be clearly disclosed.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy or the Microsoft Edge extension, please contact:<br />
+      Email: <a href="mailto:klamate.jun@gmail.com">klamate.jun@gmail.com</a>
+    </p>
+
+    <footer>
+      Asset Listing Assistant for itch.io &mdash; Independent creator tool for Microsoft Edge.
+    </footer>
+  </main>
+</body>
+</html>
