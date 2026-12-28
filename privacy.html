@@ -65,7 +65,7 @@
     <p class="meta">
       <strong>Extension:</strong> Asset Listing Assistant for itch.io (Microsoft Edge Extension)<br />
       <strong>Developer / Publisher:</strong> xunzhaogangwan<br />
-      <strong>Effective Date:</strong> December 25, 2026
+      <strong>Effective Date:</strong> December 27, 2026 (v0.2.0)
     </p>
 
     <h2>1. Overview</h2>
@@ -83,8 +83,8 @@
       account credentials, analytics, telemetry, or project files to any external server.
     </p>
     <ul>
-      <li><strong>No external network requests:</strong> Version 0.1.0 operates 100% locally inside your Microsoft Edge browser using bundled deterministic rules.</li>
-      <li><strong>No AI or third-party APIs:</strong> Your page descriptions, tags, and local folder files are never sent to any AI service or cloud backend.</li>
+      <li><strong>Read-only static benchmark sync only:</strong> At most once every 7 days (or when you click the Refresh button), version 0.2.0 sends a plain read-only <code>GET</code> request to <code>https://yimoqingcui.github.io/itch-listing-assistant-docs/tag_library.json</code> to fetch updated anonymized itch.io tag benchmarks. Zero personal information, page content, or identifiers are sent in this request, and no remote code is ever downloaded or executed.</li>
+      <li><strong>No AI or third-party APIs:</strong> Your page descriptions, tags, images, audio files, and local folder contents are processed 100% locally inside your Microsoft Edge browser and are never uploaded anywhere.</li>
       <li><strong>No tracking or ads:</strong> The extension contains no analytics scripts, tracking pixels, cookies, or advertisements.</li>
     </ul>
 
@@ -113,7 +113,7 @@
       <li><code>sidePanel</code>: Displays the extension workspace alongside your itch.io edit page in Microsoft Edge.</li>
       <li><code>activeTab</code> &amp; <code>scripting</code>: Reads and fills form fields strictly on the active itch.io edit/new project tab when triggered by you.</li>
       <li><code>storage</code>: Saves your local preferences and Undo backup on your own device.</li>
-      <li><code>host_permissions</code> (<code>itch.io/game/edit/*</code>, <code>itch.io/game/new*</code>): Restricts page access exclusively to itch.io creator project edit pages.</li>
+      <li><code>host_permissions</code> (<code>itch.io/game/edit/*</code>, <code>itch.io/game/new*</code>, <code>yimoqingcui.github.io/itch-listing-assistant-docs/*</code>): Restricts page interaction strictly to itch.io creator project edit pages, plus read-only retrieval of the static public <code>tag_library.json</code> benchmark file.</li>
     </ul>
 
     <h2>5. Changes to This Policy</h2>
