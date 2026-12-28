@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T10:42:01Z",
+  "generated_at_utc": "2026-12-28T12:17:29Z",
   "note": "Aggregated structural metadata only from public itch.io game-assets charts. Paid and free items separated.",
   "benchmarks": {
     "all": {
-      "count": 90,
-      "avg_tags": 9.43,
-      "avg_screenshots": 18.29,
-      "avg_desc_chars": 2089,
-      "avg_headings": 4.3,
-      "avg_list_items": 18.2,
-      "pct_cover_gif": 12.2,
-      "pct_screenshot_gif": 26.7,
-      "pct_inline_gif": 31.1,
-      "pct_embed_preview": 7.8,
-      "pct_license_section": 58.9,
-      "pct_contents_section": 73.3,
-      "pct_specs_section": 62.2,
-      "pct_cross_links": 68.9,
-      "pct_ai_disclosure": 6.7,
-      "pct_mentions_free_sample": 17.8,
-      "price_median_usd": 7.25,
-      "price_p25_usd": 4.0,
+      "count": 120,
+      "avg_tags": 9.38,
+      "avg_screenshots": 17.42,
+      "avg_desc_chars": 1998,
+      "avg_headings": 3.77,
+      "avg_list_items": 18.91,
+      "pct_cover_gif": 13.3,
+      "pct_screenshot_gif": 30.0,
+      "pct_inline_gif": 27.5,
+      "pct_embed_preview": 7.5,
+      "pct_license_section": 54.2,
+      "pct_contents_section": 72.5,
+      "pct_specs_section": 59.2,
+      "pct_cross_links": 67.5,
+      "pct_ai_disclosure": 11.7,
+      "pct_mentions_free_sample": 14.2,
+      "price_median_usd": 7.72,
+      "price_p25_usd": 3.96,
       "price_p75_usd": 13.39
     },
     "paid": {
-      "count": 60,
-      "avg_tags": 9.07,
-      "avg_screenshots": 20.17,
-      "avg_desc_chars": 2229,
-      "avg_headings": 3.95,
-      "avg_list_items": 24.0,
-      "pct_cover_gif": 13.3,
-      "pct_screenshot_gif": 31.7,
-      "pct_inline_gif": 31.7,
-      "pct_embed_preview": 11.7,
-      "pct_license_section": 58.3,
-      "pct_contents_section": 80.0,
-      "pct_specs_section": 66.7,
-      "pct_cross_links": 73.3,
-      "pct_ai_disclosure": 10.0,
-      "pct_mentions_free_sample": 11.7,
-      "price_median_usd": 7.25,
-      "price_p25_usd": 4.0,
+      "count": 88,
+      "avg_tags": 9.1,
+      "avg_screenshots": 18.59,
+      "avg_desc_chars": 2064,
+      "avg_headings": 3.36,
+      "avg_list_items": 23.16,
+      "pct_cover_gif": 13.6,
+      "pct_screenshot_gif": 33.0,
+      "pct_inline_gif": 25.0,
+      "pct_embed_preview": 10.2,
+      "pct_license_section": 52.3,
+      "pct_contents_section": 76.1,
+      "pct_specs_section": 60.2,
+      "pct_cross_links": 70.5,
+      "pct_ai_disclosure": 14.8,
+      "pct_mentions_free_sample": 9.1,
+      "price_median_usd": 7.72,
+      "price_p25_usd": 3.96,
       "price_p75_usd": 13.39
     },
     "free": {
-      "count": 30,
-      "avg_tags": 10.17,
-      "avg_screenshots": 14.53,
-      "avg_desc_chars": 1810,
-      "avg_headings": 5.0,
-      "avg_list_items": 6.6,
-      "pct_cover_gif": 10.0,
-      "pct_screenshot_gif": 16.7,
-      "pct_inline_gif": 30.0,
+      "count": 32,
+      "avg_tags": 10.16,
+      "avg_screenshots": 14.19,
+      "avg_desc_chars": 1820,
+      "avg_headings": 4.88,
+      "avg_list_items": 7.22,
+      "pct_cover_gif": 12.5,
+      "pct_screenshot_gif": 21.9,
+      "pct_inline_gif": 34.4,
       "pct_embed_preview": 0.0,
-      "pct_license_section": 60.0,
-      "pct_contents_section": 60.0,
-      "pct_specs_section": 53.3,
-      "pct_cross_links": 60.0,
-      "pct_ai_disclosure": 0.0,
-      "pct_mentions_free_sample": 30.0,
+      "pct_license_section": 59.4,
+      "pct_contents_section": 62.5,
+      "pct_specs_section": 56.2,
+      "pct_cross_links": 59.4,
+      "pct_ai_disclosure": 3.1,
+      "pct_mentions_free_sample": 28.1,
       "price_median_usd": 0.0,
       "price_p25_usd": 0.0,
       "price_p75_usd": 0.0
@@ -71,805 +71,805 @@
     "paid": [
       {
         "tag": "no-ai",
-        "count": 54,
-        "pct": 90.0
+        "count": 77,
+        "pct": 87.5
       },
       {
         "tag": "pixel-art",
-        "count": 29,
-        "pct": 48.3
-      },
-      {
-        "tag": "characters",
-        "count": 19,
-        "pct": 31.7
-      },
-      {
-        "tag": "godot",
-        "count": 18,
-        "pct": 30.0
-      },
-      {
-        "tag": "2d",
-        "count": 17,
-        "pct": 28.3
+        "count": 35,
+        "pct": 39.8
       },
       {
         "tag": "3d",
-        "count": 17,
-        "pct": 28.3
+        "count": 32,
+        "pct": 36.4
       },
       {
         "tag": "asset-pack",
-        "count": 17,
-        "pct": 28.3
+        "count": 29,
+        "pct": 33.0
       },
       {
-        "tag": "sprites",
-        "count": 15,
-        "pct": 25.0
+        "tag": "characters",
+        "count": 24,
+        "pct": 27.3
       },
       {
-        "tag": "rpgmaker",
-        "count": 12,
-        "pct": 20.0
+        "tag": "godot",
+        "count": 23,
+        "pct": 26.1
+      },
+      {
+        "tag": "2d",
+        "count": 20,
+        "pct": 22.7
       },
       {
         "tag": "fantasy",
-        "count": 12,
-        "pct": 20.0
+        "count": 18,
+        "pct": 20.5
+      },
+      {
+        "tag": "rpgmaker",
+        "count": 17,
+        "pct": 19.3
+      },
+      {
+        "tag": "sprites",
+        "count": 16,
+        "pct": 18.2
       },
       {
         "tag": "animation",
-        "count": 12,
-        "pct": 20.0
+        "count": 16,
+        "pct": 18.2
+      },
+      {
+        "tag": "low-poly",
+        "count": 15,
+        "pct": 17.0
+      },
+      {
+        "tag": "sound-effects",
+        "count": 15,
+        "pct": 17.0
+      },
+      {
+        "tag": "retro",
+        "count": 11,
+        "pct": 12.5
       },
       {
         "tag": "top-down",
         "count": 10,
-        "pct": 16.7
-      },
-      {
-        "tag": "retro",
-        "count": 8,
-        "pct": 13.3
-      },
-      {
-        "tag": "tileset",
-        "count": 8,
-        "pct": 13.3
-      },
-      {
-        "tag": "sound-effects",
-        "count": 8,
-        "pct": 13.3
-      },
-      {
-        "tag": "low-poly",
-        "count": 7,
-        "pct": 11.7
+        "pct": 11.4
       },
       {
         "tag": "medieval",
+        "count": 10,
+        "pct": 11.4
+      },
+      {
+        "tag": "weapons",
+        "count": 10,
+        "pct": 11.4
+      },
+      {
+        "tag": "tileset",
+        "count": 9,
+        "pct": 10.2
+      },
+      {
+        "tag": "horror",
+        "count": 8,
+        "pct": 9.1
+      },
+      {
+        "tag": "psx",
+        "count": 8,
+        "pct": 9.1
+      },
+      {
+        "tag": "unity",
+        "count": 8,
+        "pct": 9.1
+      },
+      {
+        "tag": "user-interface",
         "count": 7,
-        "pct": 11.7
+        "pct": 8.0
+      },
+      {
+        "tag": "16-bit",
+        "count": 7,
+        "pct": 8.0
       },
       {
         "tag": "16x16",
         "count": 6,
-        "pct": 10.0
+        "pct": 6.8
       },
       {
         "tag": "action-rpg",
         "count": 6,
-        "pct": 10.0
+        "pct": 6.8
       },
       {
         "tag": "gui",
         "count": 6,
-        "pct": 10.0
+        "pct": 6.8
       },
       {
-        "tag": "16-bit",
+        "tag": "sounds",
         "count": 6,
-        "pct": 10.0
+        "pct": 6.8
       },
       {
-        "tag": "weapons",
+        "tag": "audio",
         "count": 6,
-        "pct": 10.0
+        "pct": 6.8
       },
       {
-        "tag": "user-interface",
-        "count": 5,
-        "pct": 8.3
+        "tag": "animals",
+        "count": 6,
+        "pct": 6.8
       },
       {
-        "tag": "unity",
+        "tag": "animated",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "royalty-free",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "jrpg",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "rigged",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "magic",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "vfx",
+        "count": 6,
+        "pct": 6.8
+      },
+      {
+        "tag": "cute",
         "count": 5,
-        "pct": 8.3
+        "pct": 5.7
+      },
+      {
+        "tag": "unreal-engine",
+        "count": 5,
+        "pct": 5.7
       },
       {
         "tag": "dark-fantasy",
         "count": 5,
-        "pct": 8.3
+        "pct": 5.7
       },
       {
-        "tag": "royalty-free",
+        "tag": "game-assets",
         "count": 5,
-        "pct": 8.3
+        "pct": 5.7
       },
       {
-        "tag": "jrpg",
+        "tag": "monsters",
         "count": 5,
-        "pct": 8.3
+        "pct": 5.7
+      },
+      {
+        "tag": "models",
+        "count": 5,
+        "pct": 5.7
       },
       {
         "tag": "real-time-strategy",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
         "tag": "cozy",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
-        "tag": "cute",
+        "tag": "asset",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
         "tag": "assets",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
-        "tag": "psx",
+        "tag": "music",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
-        "tag": "animated",
+        "tag": "textures",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
+      },
+      {
+        "tag": "combat",
+        "count": 4,
+        "pct": 4.5
+      },
+      {
+        "tag": "shaders",
+        "count": 4,
+        "pct": 4.5
+      },
+      {
+        "tag": "blender",
+        "count": 4,
+        "pct": 4.5
+      },
+      {
+        "tag": "fps",
+        "count": 4,
+        "pct": 4.5
+      },
+      {
+        "tag": "snes",
+        "count": 4,
+        "pct": 4.5
       },
       {
         "tag": "icons",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
-        "tag": "game-assets",
+        "tag": "roblox",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
-        "tag": "rigged",
+        "tag": "ps1",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
       },
       {
         "tag": "roguelike",
         "count": 4,
-        "pct": 6.7
+        "pct": 4.5
+      },
+      {
+        "tag": "effects",
+        "count": 4,
+        "pct": 4.5
+      },
+      {
+        "tag": "bundle",
+        "count": 3,
+        "pct": 3.4
+      },
+      {
+        "tag": "modular",
+        "count": 3,
+        "pct": 3.4
       },
       {
         "tag": "buttons",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
-        "tag": "asset",
+        "tag": "farming",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
-        "tag": "music",
+        "tag": "swords",
         "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "sounds",
-        "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "textures",
-        "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "horror",
-        "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "animals",
-        "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
         "tag": "unreal",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
-        "tag": "unreal-engine",
+        "tag": "stylized",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
-        "tag": "snes",
+        "tag": "furry",
         "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "monsters",
-        "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "models",
-        "count": 3,
-        "pct": 5.0
-      },
-      {
-        "tag": "magic",
-        "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
         "tag": "pixel",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
         "tag": "isometric",
         "count": 3,
-        "pct": 5.0
+        "pct": 3.4
       },
       {
-        "tag": "bundle",
+        "tag": "game-audio",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
+      },
+      {
+        "tag": "ui-sounds",
+        "count": 2,
+        "pct": 2.3
       },
       {
         "tag": "graphics",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
-        "tag": "audio",
+        "tag": "gamemaker",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
         "tag": "farm",
         "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "farming",
-        "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "swords",
-        "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
         "tag": "environment",
         "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "shaders",
-        "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
         "tag": "humanoid",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
-        "tag": "fps",
+        "tag": "fbx",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
+      },
+      {
+        "tag": "character-customization",
+        "count": 2,
+        "pct": 2.3
       },
       {
         "tag": "tilemap",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
         "tag": "interior",
         "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
-        "tag": "roblox",
+        "tag": "roblox-studio",
         "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "effects",
-        "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "vfx",
-        "count": 2,
-        "pct": 3.3
+        "pct": 2.3
       },
       {
         "tag": "tiles",
         "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "8-direction",
-        "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "guns",
-        "count": 2,
-        "pct": 3.3
-      },
-      {
-        "tag": "collection",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "modular",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "clicks",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "game-audio",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "ui-sounds",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "spritesheet",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "hd",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "storygame",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "gamemaker",
-        "count": 1,
-        "pct": 1.7
-      },
-      {
-        "tag": "crafting",
-        "count": 1,
-        "pct": 1.7
+        "pct": 2.3
       }
     ],
     "free": [
       {
         "tag": "no-ai",
-        "count": 30,
-        "pct": 100.0
+        "count": 31,
+        "pct": 96.9
       },
       {
         "tag": "3d",
-        "count": 22,
-        "pct": 73.3
+        "count": 23,
+        "pct": 71.9
       },
       {
         "tag": "godot",
-        "count": 16,
-        "pct": 53.3
+        "count": 17,
+        "pct": 53.1
       },
       {
         "tag": "asset-pack",
-        "count": 12,
-        "pct": 40.0
+        "count": 13,
+        "pct": 40.6
       },
       {
         "tag": "fantasy",
         "count": 11,
-        "pct": 36.7
+        "pct": 34.4
       },
       {
         "tag": "low-poly",
         "count": 10,
-        "pct": 33.3
+        "pct": 31.2
       },
       {
         "tag": "animation",
-        "count": 7,
-        "pct": 23.3
+        "count": 8,
+        "pct": 25.0
       },
       {
         "tag": "unity",
-        "count": 7,
-        "pct": 23.3
+        "count": 8,
+        "pct": 25.0
       },
       {
         "tag": "unreal-engine",
-        "count": 7,
-        "pct": 23.3
+        "count": 8,
+        "pct": 25.0
       },
       {
         "tag": "2d",
-        "count": 7,
-        "pct": 23.3
+        "count": 8,
+        "pct": 25.0
       },
       {
         "tag": "pixel-art",
         "count": 7,
-        "pct": 23.3
+        "pct": 21.9
       },
       {
         "tag": "characters",
         "count": 6,
-        "pct": 20.0
+        "pct": 18.8
       },
       {
         "tag": "medieval",
         "count": 5,
-        "pct": 16.7
+        "pct": 15.6
       },
       {
         "tag": "modular",
         "count": 5,
-        "pct": 16.7
+        "pct": 15.6
       },
       {
         "tag": "roguelike",
         "count": 5,
-        "pct": 16.7
+        "pct": 15.6
+      },
+      {
+        "tag": "humanoid",
+        "count": 4,
+        "pct": 12.5
       },
       {
         "tag": "tileset",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
         "tag": "top-down",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
         "tag": "sprites",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
         "tag": "game-assets",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
         "tag": "environment",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
         "tag": "props",
         "count": 4,
-        "pct": 13.3
+        "pct": 12.5
       },
       {
-        "tag": "humanoid",
+        "tag": "combat",
         "count": 3,
-        "pct": 10.0
+        "pct": 9.4
+      },
+      {
+        "tag": "locomotion",
+        "count": 3,
+        "pct": 9.4
       },
       {
         "tag": "16x16",
         "count": 3,
-        "pct": 10.0
+        "pct": 9.4
       },
       {
         "tag": "monsters",
         "count": 3,
-        "pct": 10.0
-      },
-      {
-        "tag": "combat",
-        "count": 2,
-        "pct": 6.7
-      },
-      {
-        "tag": "locomotion",
-        "count": 2,
-        "pct": 6.7
+        "pct": 9.4
       },
       {
         "tag": "rig",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "action-rpg",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "gamemaker",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "rigged",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "stylized",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "nature",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "rocks",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "trees",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "animated",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "models",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "real-time-strategy",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "enemies",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "skeletons",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "weapons",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
       },
       {
         "tag": "farming",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
+      },
+      {
+        "tag": "icons",
+        "count": 2,
+        "pct": 6.2
       },
       {
         "tag": "crafting",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
+      },
+      {
+        "tag": "casual",
+        "count": 2,
+        "pct": 6.2
       },
       {
         "tag": "horror",
         "count": 2,
-        "pct": 6.7
+        "pct": 6.2
+      },
+      {
+        "tag": "royalty-free",
+        "count": 2,
+        "pct": 6.2
       },
       {
         "tag": "parkour",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "retro",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "rpgmaker",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "base-characters",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "base-models",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "humans",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "character-customization",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "knight",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "outfits",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "peasant",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "forest",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "ghibli",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "village",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "foliage",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "grass",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "terrain",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "dungeon",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "exploration",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "roguelite",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "boss",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "demon",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "goblin",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "architecture",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "city",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "nyc",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "street",
         "count": 1,
-        "pct": 3.3
-      },
-      {
-        "tag": "icons",
-        "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "buildings",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "castle",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "hexagon",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "fishing",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "hammer",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "lockpick",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "tool",
         "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       },
       {
         "tag": "tools",
         "count": 1,
-        "pct": 3.3
-      },
-      {
-        "tag": "gems",
-        "count": 1,
-        "pct": 3.3
-      },
-      {
-        "tag": "gold",
-        "count": 1,
-        "pct": 3.3
+        "pct": 3.1
       }
     ]
   },
@@ -879,54 +879,103 @@
         "no-ai",
         "pixel-art"
       ],
-      "count": 27
-    },
-    {
-      "pair": [
-        "characters",
-        "no-ai"
-      ],
-      "count": 17
-    },
-    {
-      "pair": [
-        "2d",
-        "no-ai"
-      ],
-      "count": 16
+      "count": 33
     },
     {
       "pair": [
         "asset-pack",
         "no-ai"
       ],
-      "count": 16
-    },
-    {
-      "pair": [
-        "godot",
-        "no-ai"
-      ],
-      "count": 14
+      "count": 26
     },
     {
       "pair": [
         "3d",
         "no-ai"
       ],
-      "count": 14
+      "count": 24
+    },
+    {
+      "pair": [
+        "characters",
+        "no-ai"
+      ],
+      "count": 19
+    },
+    {
+      "pair": [
+        "2d",
+        "no-ai"
+      ],
+      "count": 18
+    },
+    {
+      "pair": [
+        "no-ai",
+        "rpgmaker"
+      ],
+      "count": 17
+    },
+    {
+      "pair": [
+        "godot",
+        "no-ai"
+      ],
+      "count": 16
+    },
+    {
+      "pair": [
+        "pixel-art",
+        "rpgmaker"
+      ],
+      "count": 16
+    },
+    {
+      "pair": [
+        "fantasy",
+        "no-ai"
+      ],
+      "count": 16
+    },
+    {
+      "pair": [
+        "asset-pack",
+        "pixel-art"
+      ],
+      "count": 16
+    },
+    {
+      "pair": [
+        "3d",
+        "characters"
+      ],
+      "count": 15
+    },
+    {
+      "pair": [
+        "3d",
+        "low-poly"
+      ],
+      "count": 15
     },
     {
       "pair": [
         "no-ai",
         "sprites"
       ],
+      "count": 15
+    },
+    {
+      "pair": [
+        "no-ai",
+        "sound-effects"
+      ],
       "count": 14
     },
     {
       "pair": [
-        "asset-pack",
-        "pixel-art"
+        "3d",
+        "godot"
       ],
       "count": 13
     },
@@ -939,15 +988,8 @@
     },
     {
       "pair": [
-        "no-ai",
-        "rpgmaker"
-      ],
-      "count": 12
-    },
-    {
-      "pair": [
-        "pixel-art",
-        "rpgmaker"
+        "low-poly",
+        "no-ai"
       ],
       "count": 12
     },
@@ -960,71 +1002,113 @@
     },
     {
       "pair": [
-        "fantasy",
-        "no-ai"
-      ],
-      "count": 11
-    },
-    {
-      "pair": [
-        "pixel-art",
-        "top-down"
-      ],
-      "count": 10
-    },
-    {
-      "pair": [
-        "3d",
-        "characters"
-      ],
-      "count": 10
-    },
-    {
-      "pair": [
         "animation",
         "no-ai"
       ],
-      "count": 10
-    },
-    {
-      "pair": [
-        "no-ai",
-        "top-down"
-      ],
-      "count": 9
-    },
-    {
-      "pair": [
-        "3d",
-        "godot"
-      ],
-      "count": 9
-    },
-    {
-      "pair": [
-        "animation",
-        "characters"
-      ],
-      "count": 9
-    },
-    {
-      "pair": [
-        "characters",
-        "pixel-art"
-      ],
-      "count": 9
+      "count": 12
     },
     {
       "pair": [
         "no-ai",
         "retro"
       ],
-      "count": 8
+      "count": 10
+    },
+    {
+      "pair": [
+        "pixel-art",
+        "top-down"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "medieval",
+        "no-ai"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "animation",
+        "characters"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "fantasy",
+        "pixel-art"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "asset-pack",
+        "characters"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "3d",
+        "asset-pack"
+      ],
+      "count": 10
+    },
+    {
+      "pair": [
+        "no-ai",
+        "top-down"
+      ],
+      "count": 9
     },
     {
       "pair": [
         "pixel-art",
         "tileset"
+      ],
+      "count": 9
+    },
+    {
+      "pair": [
+        "fantasy",
+        "medieval"
+      ],
+      "count": 9
+    },
+    {
+      "pair": [
+        "characters",
+        "godot"
+      ],
+      "count": 9
+    },
+    {
+      "pair": [
+        "2d",
+        "asset-pack"
+      ],
+      "count": 9
+    },
+    {
+      "pair": [
+        "characters",
+        "pixel-art"
+      ],
+      "count": 9
+    },
+    {
+      "pair": [
+        "no-ai",
+        "tileset"
+      ],
+      "count": 8
+    },
+    {
+      "pair": [
+        "characters",
+        "low-poly"
       ],
       "count": 8
     },
@@ -1037,6 +1121,13 @@
     },
     {
       "pair": [
+        "3d",
+        "psx"
+      ],
+      "count": 8
+    },
+    {
+      "pair": [
         "characters",
         "sprites"
       ],
@@ -1044,15 +1135,15 @@
     },
     {
       "pair": [
-        "characters",
-        "godot"
+        "no-ai",
+        "weapons"
       ],
       "count": 8
     },
     {
       "pair": [
-        "fantasy",
-        "pixel-art"
+        "animation",
+        "asset-pack"
       ],
       "count": 8
     },
@@ -1062,97 +1153,6 @@
         "top-down"
       ],
       "count": 7
-    },
-    {
-      "pair": [
-        "no-ai",
-        "tileset"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "3d",
-        "low-poly"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "no-ai",
-        "sound-effects"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "2d",
-        "characters"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "medieval",
-        "no-ai"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "2d",
-        "asset-pack"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "animation",
-        "asset-pack"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "animation",
-        "pixel-art"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "asset-pack",
-        "characters"
-      ],
-      "count": 7
-    },
-    {
-      "pair": [
-        "16x16",
-        "no-ai"
-      ],
-      "count": 6
-    },
-    {
-      "pair": [
-        "16x16",
-        "pixel-art"
-      ],
-      "count": 6
-    },
-    {
-      "pair": [
-        "action-rpg",
-        "no-ai"
-      ],
-      "count": 6
-    },
-    {
-      "pair": [
-        "action-rpg",
-        "pixel-art"
-      ],
-      "count": 6
     }
   ],
   "known_genre_tag_duplicates": {
